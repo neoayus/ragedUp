@@ -1,5 +1,74 @@
 [
   {
+    "slug": "thass",
+    "title": "Thass",
+    "type": "Single",
+    "status": "Released",
+    "year": 2026,
+    "cover": "thass",
+    "color": "#2a170c",
+    "about": "Birthday Banger",
+    "credits": "",
+    "links": {
+      "spotify": "",
+      "appleMusic": "",
+      "youtube": "",
+      "deezer": ""
+    },
+    "tracks": [
+      {
+        "title": "Thass",
+        "duration": "2:47"
+      }
+    ]
+  },
+  {
+    "slug": "mr-kumaon",
+    "title": "Mr. Kumaon",
+    "type": "Album",
+    "status": "In development",
+    "year": null,
+    "cover": "mr",
+    "color": "#3d6b78",
+    "about": "The second album, still being made.",
+    "credits": "",
+    "links": {
+      "spotify": "",
+      "appleMusic": "",
+      "youtube": "",
+      "deezer": ""
+    },
+    "tracks": [
+      {
+        "title": "Maa Saraswati",
+        "note": "Lead single"
+      }
+    ],
+    "upcoming": true
+  },
+  {
+    "slug": "laati-mita-dekh",
+    "title": "Laati Mita Dekh",
+    "type": "Single",
+    "status": "Released",
+    "year": 2026,
+    "cover": "laatiMiteDekh",
+    "color": "#191919",
+    "about": "",
+    "credits": "",
+    "links": {
+      "spotify": "",
+      "appleMusic": "",
+      "youtube": "",
+      "deezer": ""
+    },
+    "tracks": [
+      {
+        "title": "Laati Mita Dekh"
+      }
+    ]
+  },
+  {
     "slug": "gau-chu-kumaon",
     "title": "Gau Chu Kumaon",
     "type": "Album",
@@ -52,10 +121,10 @@
   },
   {
     "slug": "dagdu",
-    "title": "Dagdu",
+    "title": "Dagdu (Disk A)",
     "type": "Mixtape",
-    "status": "Part A out, Part B pending",
-    "year": null,
+    "status": "(Disk B pending)",
+    "year": 2026,
     "cover": "dagdu",
     "color": "#4a0508",
     "about": "A mixtape released in a staggered rollout.",
@@ -77,7 +146,7 @@
         "title": "X"
       },
       {
-        "title": "Y, MWS / Yeah Man What's Up"
+        "title": "YMWS (Yeah Man What's Up)"
       },
       {
         "title": "Pak"
@@ -91,56 +160,12 @@
     ]
   },
   {
-    "slug": "thass",
-    "title": "Thass",
-    "type": "Single",
-    "status": "Released",
-    "year": 2026,
-    "cover": "thass",
-    "color": "#2a170c",
-    "about": "A birthday release.",
-    "credits": "",
-    "links": {
-      "spotify": "",
-      "appleMusic": "",
-      "youtube": "",
-      "deezer": ""
-    },
-    "tracks": [
-      {
-        "title": "Thass"
-      }
-    ]
-  },
-  {
-    "slug": "laati-mita-dekh",
-    "title": "Laati Mita Dekh",
-    "type": "Single",
-    "status": "Released",
-    "year": 2026,
-    "cover": "mark",
-    "color": "#191919",
-    "about": "",
-    "credits": "",
-    "links": {
-      "spotify": "",
-      "appleMusic": "",
-      "youtube": "",
-      "deezer": ""
-    },
-    "tracks": [
-      {
-        "title": "Laati Mita Dekh"
-      }
-    ]
-  },
-  {
     "slug": "first-rush",
     "title": "First Rush",
     "type": "Single",
     "status": "Released",
     "year": null,
-    "cover": "mark",
+    "cover": "firstRush",
     "color": "#191919",
     "about": "",
     "credits": "",
@@ -162,7 +187,7 @@
     "type": "Single",
     "status": "Released",
     "year": 2025,
-    "cover": "mark",
+    "cover": "heyGoriyHeyNanda",
     "color": "#191919",
     "about": "",
     "credits": "",
@@ -177,29 +202,5 @@
         "title": "Hey Goriya, Hey Nanda"
       }
     ]
-  },
-  {
-    "slug": "mr-kumaon",
-    "title": "Mr. Kumaon",
-    "type": "Album",
-    "status": "In development",
-    "year": null,
-    "cover": "mr",
-    "color": "#3d6b78",
-    "about": "The second album, still being made.",
-    "credits": "",
-    "links": {
-      "spotify": "",
-      "appleMusic": "",
-      "youtube": "",
-      "deezer": ""
-    },
-    "tracks": [
-      {
-        "title": "Maa Saraswati",
-        "note": "Lead single"
-      }
-    ],
-    "upcoming": true
   }
 ]
