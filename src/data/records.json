@@ -1,0 +1,205 @@
+[
+  {
+    "slug": "gau-chu-kumaon",
+    "title": "Gau Chu Kumaon",
+    "type": "Album",
+    "status": "Released",
+    "year": 2026,
+    "cover": "gau",
+    "color": "#c20e2f",
+    "about": "The debut album.",
+    "credits": "Produced, mixed and mastered by Gitesh Guari",
+    "links": {
+      "spotify": "https://open.spotify.com/album/0G4uyRxaJ2rZglLP6X2xFx",
+      "appleMusic": "https://music.apple.com/us/album/gau-chu-kumaon/6810324921",
+      "youtube": "",
+      "deezer": "https://www.deezer.com/en/album/1075087132"
+    },
+    "tracks": [
+      {
+        "title": "Vakkhi Gau (Intro)",
+        "duration": "2:01"
+      },
+      {
+        "title": "Hilltown",
+        "duration": "2:22"
+      },
+      {
+        "title": "Sab Bhal Haul",
+        "duration": "2:02"
+      },
+      {
+        "title": "Nazrein Churao",
+        "duration": "2:08"
+      },
+      {
+        "title": "Hit Mero Gau",
+        "duration": "4:15"
+      },
+      {
+        "title": "Mr. Kumaon",
+        "duration": "2:28"
+      },
+      {
+        "title": "Dhyan Rakh",
+        "duration": "2:39"
+      },
+      {
+        "title": "Gau Chu Kumao (Title Track)",
+        "duration": "3:17"
+      }
+    ]
+  },
+  {
+    "slug": "dagdu",
+    "title": "Dagdu",
+    "type": "Mixtape",
+    "status": "Part A out, Part B pending",
+    "year": null,
+    "cover": "dagdu",
+    "color": "#4a0508",
+    "about": "A mixtape released in a staggered rollout.",
+    "credits": "",
+    "links": {
+      "spotify": "",
+      "appleMusic": "",
+      "youtube": "",
+      "deezer": ""
+    },
+    "tracks": [
+      {
+        "title": "Red"
+      },
+      {
+        "title": "Kanda"
+      },
+      {
+        "title": "X"
+      },
+      {
+        "title": "Y, MWS / Yeah Man What's Up"
+      },
+      {
+        "title": "Pak"
+      },
+      {
+        "title": "Thadfad",
+        "feat": [
+          "Ghildiyal"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "thass",
+    "title": "Thass",
+    "type": "Single",
+    "status": "Released",
+    "year": 2026,
+    "cover": "thass",
+    "color": "#2a170c",
+    "about": "A birthday release.",
+    "credits": "",
+    "links": {
+      "spotify": "",
+      "appleMusic": "",
+      "youtube": "",
+      "deezer": ""
+    },
+    "tracks": [
+      {
+        "title": "Thass"
+      }
+    ]
+  },
+  {
+    "slug": "laati-mita-dekh",
+    "title": "Laati Mita Dekh",
+    "type": "Single",
+    "status": "Released",
+    "year": 2026,
+    "cover": "mark",
+    "color": "#191919",
+    "about": "",
+    "credits": "",
+    "links": {
+      "spotify": "",
+      "appleMusic": "",
+      "youtube": "",
+      "deezer": ""
+    },
+    "tracks": [
+      {
+        "title": "Laati Mita Dekh"
+      }
+    ]
+  },
+  {
+    "slug": "first-rush",
+    "title": "First Rush",
+    "type": "Single",
+    "status": "Released",
+    "year": null,
+    "cover": "mark",
+    "color": "#191919",
+    "about": "",
+    "credits": "",
+    "links": {
+      "spotify": "",
+      "appleMusic": "",
+      "youtube": "",
+      "deezer": ""
+    },
+    "tracks": [
+      {
+        "title": "First Rush"
+      }
+    ]
+  },
+  {
+    "slug": "hey-goriya-hey-nanda",
+    "title": "Hey Goriya, Hey Nanda",
+    "type": "Single",
+    "status": "Released",
+    "year": 2025,
+    "cover": "mark",
+    "color": "#191919",
+    "about": "",
+    "credits": "",
+    "links": {
+      "spotify": "",
+      "appleMusic": "",
+      "youtube": "",
+      "deezer": ""
+    },
+    "tracks": [
+      {
+        "title": "Hey Goriya, Hey Nanda"
+      }
+    ]
+  },
+  {
+    "slug": "mr-kumaon",
+    "title": "Mr. Kumaon",
+    "type": "Album",
+    "status": "In development",
+    "year": null,
+    "cover": "mr",
+    "color": "#3d6b78",
+    "about": "The second album, still being made.",
+    "credits": "",
+    "links": {
+      "spotify": "",
+      "appleMusic": "",
+      "youtube": "",
+      "deezer": ""
+    },
+    "tracks": [
+      {
+        "title": "Maa Saraswati",
+        "note": "Lead single"
+      }
+    ],
+    "upcoming": true
+  }
+]

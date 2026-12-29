@@ -1,0 +1,44 @@
+[
+  {
+    "id": "youtube",
+    "label": "YouTube",
+    "handle": "@ragedup",
+    "url": "https://www.youtube.com/@ragedup"
+  },
+  {
+    "id": "instagram",
+    "label": "Instagram",
+    "handle": "@ragedupp",
+    "url": "https://www.instagram.com/ragedupp/"
+  },
+  {
+    "id": "x",
+    "label": "X",
+    "handle": "@ragedup",
+    "url": "https://x.com/ragedup"
+  },
+  {
+    "id": "spotify",
+    "label": "Spotify",
+    "handle": "Gau Chu Kumaon",
+    "url": "https://open.spotify.com/album/0G4uyRxaJ2rZglLP6X2xFx"
+  },
+  {
+    "id": "appleMusic",
+    "label": "Apple Music",
+    "handle": "Gau Chu Kumaon",
+    "url": "https://music.apple.com/us/album/gau-chu-kumaon/6810324921"
+  },
+  {
+    "id": "deezer",
+    "label": "Deezer",
+    "handle": "Gau Chu Kumaon",
+    "url": "https://www.deezer.com/en/album/1075087132"
+  },
+  {
+    "id": "genius",
+    "label": "Genius",
+    "handle": "",
+    "url": ""
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "artist": {
+    "languages": [
+      "Kumaoni",
+      "Hindi",
+      "English"
+    ]
+  },
+  "genres": [
+    "Hip hop",
+    "Conscious rap",
+    "Pahadi hip hop",
+    "Desi hip hop"
+  ],
+  "collaborators": [
+    "Ghildiyal",
+    "Akash Raturi",
+    "Aman Budlakoti",
+    "Yung Noven",
+    "Kobi Dai",
+    "2FISTED",
+    "Flawed"
+  ],
+  "timeline": [
+    {
+      "title": "Hey Goriya, Hey Nanda"
+    },
+    {
+      "title": "First Rush"
+    },
+    {
+      "title": "Red",
+      "from": "Dagdu"
+    },
+    {
+      "title": "Kanda",
+      "from": "Dagdu"
+    },
+    {
+      "title": "X",
+      "from": "Dagdu"
+    },
+    {
+      "title": "Y, MWS / Yeah Man What's Up",
+      "from": "Dagdu"
+    },
+    {
+      "title": "Pak",
+      "from": "Dagdu"
+    },
+    {
+      "title": "Thadfad",
+      "from": "Dagdu"
+    },
+    {
+      "title": "Gau Chu Kumaon",
+      "year": 2026
+    },
+    {
+      "title": "Laati Mita Dekh"
+    },
+    {
+      "title": "Thass"
+    }
+  ]
+}
