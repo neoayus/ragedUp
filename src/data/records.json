@@ -10,9 +10,9 @@
     "about": "Birthday Banger",
     "credits": "",
     "links": {
-      "spotify": "",
-      "appleMusic": "",
-      "youtube": "",
+      "spotify": "https://open.spotify.com/album/0HMBFPc8GM3WornswxSj85?si=T-otCJfRS5ChQOi2BVYs5Q",
+      "appleMusic": "https://music.apple.com/us/album/thass-single/6838498770",
+      "youtube": "https://youtu.be/KxZdW3D6VTY?si=F4ruUeMHvy0EZ2Z0",
       "deezer": ""
     },
     "tracks": [
@@ -27,20 +27,21 @@
     "title": "Mr. Kumaon",
     "type": "Album",
     "status": "In development",
-    "year": null,
+    "year": 2026,
     "cover": "mr",
     "color": "#3d6b78",
     "about": "The second album, still being made.",
     "credits": "",
     "links": {
-      "spotify": "",
-      "appleMusic": "",
+      "spotify": "https://open.spotify.com/album/4ZhqKN4RVCS6FzjU4Bf3dL?si=xBIenOGbTimzIB8Pbf2ECQ",
+      "appleMusic": "https://music.apple.com/us/album/ma-saraswati-single/6830843475",
       "youtube": "",
       "deezer": ""
     },
     "tracks": [
       {
         "title": "Maa Saraswati",
+        "duration": "2:16",
         "note": "Lead single"
       }
     ],
@@ -57,14 +58,15 @@
     "about": "",
     "credits": "",
     "links": {
-      "spotify": "",
-      "appleMusic": "",
-      "youtube": "",
+      "spotify": "https://open.spotify.com/track/0I0XTW6P4YMCZaAzKurIAc?si=f42ae9d7c0ae4d96",
+      "appleMusic": "https://music.apple.com/us/album/lati-mite-dekh-single/6819540314",
+      "youtube": "https://youtu.be/u0Gn01yff3Q?si=AKVL3E7gSv5OqLQE",
       "deezer": ""
     },
     "tracks": [
       {
-        "title": "Laati Mita Dekh"
+        "title": "Laati Mita Dekh",
+        "duration": "2:12"
       }
     ]
   },
@@ -81,7 +83,7 @@
     "links": {
       "spotify": "https://open.spotify.com/album/0G4uyRxaJ2rZglLP6X2xFx",
       "appleMusic": "https://music.apple.com/us/album/gau-chu-kumaon/6810324921",
-      "youtube": "",
+      "youtube": "https://youtu.be/1f-I_Au4IHQ?si=njnKdL-sUegoIl8A",
       "deezer": "https://www.deezer.com/en/album/1075087132"
     },
     "tracks": [
@@ -137,22 +139,28 @@
     },
     "tracks": [
       {
-        "title": "Red"
+        "title": "Red",
+        "duration": "2:00"
       },
       {
-        "title": "Kanda"
+        "title": "Kanda",
+        "duration": "3:32"
       },
       {
-        "title": "X"
+        "title": "X",
+        "duration": "3:20"
       },
       {
-        "title": "YMWS (Yeah Man What's Up)"
+        "title": "YMWS (Yeah Man What's Up)",
+        "duration": "2:40"
       },
       {
-        "title": "Pak"
+        "title": "Paankh",
+        "duration": "4:34"
       },
       {
-        "title": "Thadfad",
+        "title": "Dhai Pahaid",
+        "duration": "3:56",
         "feat": [
           "Ghildiyal"
         ]
@@ -170,14 +178,15 @@
     "about": "",
     "credits": "",
     "links": {
-      "spotify": "",
-      "appleMusic": "",
+      "spotify": "https://open.spotify.com/track/2rHDIENBYZopJGDEGEXmhE?si=4b70f68d8bab40db",
+      "appleMusic": "https://music.apple.com/us/album/first-rush-single/1841361169",
       "youtube": "",
       "deezer": ""
     },
     "tracks": [
       {
-        "title": "First Rush"
+        "title": "First Rush",
+        "duration": "2:20"
       }
     ]
   },
@@ -192,14 +201,15 @@
     "about": "",
     "credits": "",
     "links": {
-      "spotify": "",
-      "appleMusic": "",
-      "youtube": "",
+      "spotify": "https://open.spotify.com/track/3JabLlWFAwhZLa3Bozl6fL?si=b1cea3f6c60740d2",
+      "appleMusic": "https://music.apple.com/us/song/hey-goriya-hey-nanda-folk-pahadi-jagar-feat-flawed/1823718539",
+      "youtube": "https://youtu.be/pNfeAUx6J28?si=bLoPy1JJep474k4k",
       "deezer": ""
     },
     "tracks": [
       {
-        "title": "Hey Goriya, Hey Nanda"
+        "title": "Hey Goriya, Hey Nanda",
+        "duration": "3:36"
       }
     ]
   }
